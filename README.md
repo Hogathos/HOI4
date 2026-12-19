@@ -1,6 +1,6 @@
 # HOI4
 
-Hearts of Iron IV mods, tools, and parser — game modding.
+Hearts of Iron IV mods, tools, and parser: game modding.
 
 ## What is in here
 
